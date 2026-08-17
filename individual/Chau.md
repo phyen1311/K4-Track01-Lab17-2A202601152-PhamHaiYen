@@ -2,10 +2,10 @@
 
 - **Họ và tên:** Huỳnh Thị Hải Châu
 - **Mã học viên:** 2A202601912
-- **Nhóm:** Track 1
+- **Nhóm:** 2thanhvien
 - **Case study:** Case B — AI Notes: Personal Learning Notes
 
-> **Phạm vi báo cáo:** Reverse-engineering từ solution directive đến evidence cần kiểm tra. Phần chốt Problem Hypothesis và Solution Parking Lot sẽ được hoàn thiện sau trong README của nhóm.
+> **Phạm vi báo cáo:** Reverse-engineering từ solution directive đến evidence cần kiểm tra. Phần chốt Problem Hypothesis và Solution Parking Lot sẽ được hoàn thiện sau trong Report của nhóm.
 
 ## 1. Solution — Gỡ solution khỏi hình thức cụ thể
 
