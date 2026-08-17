@@ -4,8 +4,8 @@
 ## 1. Thông tin cá nhân và nhóm
 * **Họ và tên:** Phạm Hải Yến
 * **Mã học viên (MHV):** 2A202601152
-* **Tên nhóm:** [Điền tên nhóm của bạn]
-* **Thành viên trong nhóm:** [Điền tên các thành viên khác]
+* **Tên nhóm:** 2thanhvien
+* **Thành viên trong nhóm:** Huỳnh Thị Hải Châu - 2A202601912
 * **Case study đã chọn:** Case B — AI Notes: Personal Learning Notes
 
 ---
